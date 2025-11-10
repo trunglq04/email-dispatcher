@@ -1,0 +1,6 @@
+# Compiled Go binary
+email-dispatcher
+
+# IDE configuration
+.vscode/
+.idea/
